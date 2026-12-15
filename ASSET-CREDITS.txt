@@ -1,0 +1,13 @@
+PAINTBALL ARENA — third-party assets
+
+Player model: "FREE [Military Soldier] RIGGED" by BAMEN, CC BY 4.0, https://sketchfab.com/3d-models/free-military-soldier-rigged-e9c56308a67d4a3db62e914fafa4d198
+Model adapted and animation clips retargeted by cktang88/3d-fps: https://github.com/cktang88/3d-fps (public/assets/models/characters/soldier.glb). Further changes in Paintball Arena: team colors, scaling, attached sports marker, animation selection and integration.
+Animation clips: Quaternius Universal Animation Library 1 & 2 (CC0), https://quaternius.com/
+Motion capture clips: Ian Mason, Sebastian Starke and Taku Komura, 100STYLE dataset, CC BY 4.0, https://zenodo.org/records/8127870; extracted, looped and retargeted by cktang88/3d-fps.
+CC BY 4.0 license: https://creativecommons.org/licenses/by/4.0/
+
+Stadium 01 HDRI: Sergej Majboroda / Poly Haven, CC0. https://polyhaven.com/a/stadium_01. Binary mirror: https://github.com/volodymyrsaienko240/3D-Robot-Model/blob/main/stadium_01_1k.hdr
+Leafy Grass texture (if available): Poly Haven, CC0, https://polyhaven.com/a/leafy_grass
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js and loaders: MIT, https://github.com/mrdoob/three.js
